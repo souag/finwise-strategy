@@ -4,22 +4,33 @@
 
 ## Leading indicators
 
-_The biggest drop-off stage from Module 1, and two leading indicators that would move users past it, each with why._
+**Biggest drop-off from Module 1:** Retention
+
+- **Onboarding completion rate:** Numbers of users signing up and getting fully onboarded
+- **Data import rate:** Users trying the product core feature by uploading data on the platform
 
 _____
 
 ## Lagging indicators
 
-_The lagging result that confirms your strategy worked, and why._
+- **Trail to Paid Conversion rate:** If the trial user conversion into a paid user, it shows the value proposition and product market fit
 
 _____
 
 ## The data pattern
 
-_The pattern you saw in each of the five metrics (a Cliff, a Slow Leak, a Ceiling or Unclear)._
+**Metric patterns:**
 
-_Whether your leading indicator moved with trial-to-paid conversion, and what you observed._
+- **Trial-to-Paid Conversion Rate:** Ceiling
+- **Financial Modeling Feature Usage %:** Cliff
+- **Get Started Import Feature Usage %:** Ceiling
+- **Average Session Duration:** Unclear
+- **Average Sessions Per User:** Ceiling
 
-_Your updated hypothesis: FinWise's biggest growth opportunity and the leading indicator you'd focus on, and why._
+**Leading indicator tested:** Data import rate against Trial-to-Paid Conversion Rate: it moved with conversion.
+
+**What I observed:** When the trial to paid conversion moves, the data import usage improves in the same direction
+
+**Updated hypothesis:** I now believe FinWise’s biggest growth opportunity is Churn, and the leading indicator I would focus on is Data import rate because it is a get-started step that can be measured early in the trial, though current data don't yet show it predicts payment.
 
 _____
