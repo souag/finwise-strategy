@@ -4,27 +4,32 @@
 
 ## Method
 
-_The test design (A/B, Multi-Armed Bandit, Holdout, Geo or Switchback) and why it fits your hypothesis._
+**Method:** A/B Test
+
+**Why:** _(not filled in)_
 
 _____
 
 ## Hypothesis + primary metric
 
-_If we change X for Y users, we expect to see Z._
+If we A guided import flow for New trials randomly split into guided-import vs. current flow. Randomize, don't compare self-selected importers, because motivated users import more and also retain more, we expect to see Retention of those who pay, such as active at day 90.
 
-_Your primary metric and your success threshold._
+**Primary metric:** Data import rate - increase by 10%
+
+**Success threshold:** Use import completion and day-30 activity as the primary metrics, not conversion. Going from 2% to 3% conversion needs about 3,800 trials per arm, roughly 15 months at your ~500 trials a month. Treat conversion as a secondary metric that you read directionally. Set the threshold after you measure the baseline. A first-import completion lift is also the check that the feature worked at all.
 
 _____
 
 ## Guardrail + read date
 
-- **Guardrail:** _the metric that must not get worse, and by how much._
-- **Read date:** _when you'll read the results, set before you start._
+- **Guardrail:** The conversion guardrail matters because a longer setup flow can hurt activation. With so few payers, you can only catch a large drop.
+- **Read date:** If trials run 14 days, enroll for 4 weeks, then read at day 74 after launch. That gives every cohort a full trial plus the 30-day activity window. If you must stop earlier, read only the import-completion metric, which resolves in days.
 
 _____
 
 ## Next moves
 
-_Your next move if it clears your threshold, and if it doesn't._
+- **If it clears your threshold:** Roll out guided import to 100% of trials, then run a second test on retention for paid accounts, such as import-linked onboarding emails or a template library.
+- **If it doesn't:** First check whether import completion rose. If it didn't, the flow failed, so redesign the flow. If completion rose but activity and retention didn't, drop import as the lever and test a different early step, such as connecting a bank feed or building a first model.
 
 _____
