@@ -6,7 +6,7 @@
 
 **Method:** A/B Test
 
-**Why:** _(not filled in)_
+**Why:** A/B fits because I'm testing one variable, guided import versus the current flow, and need a clean causal read. Randomizing at the trial level removes the self-selection bias in comparing users who chose to import against those who didn't, which is the weakness in the monthly data.
 
 _____
 
