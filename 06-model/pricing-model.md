@@ -13,7 +13,7 @@ _____
 
 ## Recommendation
 
-_(not filled in)_
+New signups are split into two arms. Control keeps the current reverse trial. Treatment gets a free tier with usage caps, unlocked when the user completes onboarding (data imported and a first useful report). Higher limits and advanced capabilities stay on the paid plan. The primary metric is onboarding completion rate, with trial-to-paid conversion and 90-day retention as the outcome reads. Roll out to all new signups only if treatment beats control on conversion and 90-day retention, and cost to serve per free user stays inside a ceiling leadership sets up front. If completers don't convert or retain better than non-completers, stop. Onboarding is then not the value moment, and we reopen the value-metric question before touching price.
 
 _____
 
